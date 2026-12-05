@@ -80,7 +80,7 @@ const Footer: React.FC<FooterProps> = ({ setCurrentView }) => {
               </li>
               <li className="flex items-center gap-3">
                 <Globe size={14} className="text-tef-gold" />
-                <span className="lowercase">tefdev-main-portfolio.vercel.app</span>
+                <span className="lowercase"></span>
               </li>
             </ul>
           </div>
