@@ -6,7 +6,7 @@ const brands = [
   { name: "Digiduka", sector: "Financial Solutions" },
   { name: "Kejadirect", sector: "House hunting Platfom" },
   { name: "Thorne Ventures", sector: "Venture Capital" },
-  { name: "Solaris Ops", sector: "Infrastructure" },
+  { name: "Solaris Ops", sector: "" },
   { name: "Nexus Security", sector: "Cyber Intelligence" },
   { name: "Vanguard", sector: "Data Analytics" },
 ];
