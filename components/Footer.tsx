@@ -31,7 +31,7 @@ const Footer: React.FC<FooterProps> = ({ setCurrentView }) => {
               <span className="font-tech text-2xl font-bold tracking-widest text-white uppercase">TEF<span className="text-tef-gold">DEVS</span></span>
             </div>
             <p className="text-tef-silver/30 text-sm font-light leading-relaxed mb-8">
-              TefDevs (Teflon Developers) is an elite tech solutions company specializing in precision digital architecture. We deliver scalable, high-performance systems for modern enterprises.
+              TefDevs (Tef Developers) is an elite tech solutions company specializing in precision digital architecture. We deliver scalable, high-performance systems for modern enterprises.
             </p>
             <div className="flex gap-6">
               <a href="#" className="text-tef-silver/40 hover:text-tef-gold transition-colors"><Github size={20} /></a>
