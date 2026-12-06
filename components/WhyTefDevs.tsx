@@ -11,7 +11,7 @@ const reasons = [
   {
     icon: <Cpu className="w-5 h-5" />,
     title: "Clean, Scalable Code",
-    desc: "We build for your 10x growth, not just for your today."
+    desc: "We build for your 10x growth, not just for your today but for your future."
   },
   {
     icon: <Zap className="w-5 h-5" />,
